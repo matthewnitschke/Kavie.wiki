@@ -1,4 +1,3 @@
-#Async Validation
 
 As of v1.1 kavie supports async validation
 
