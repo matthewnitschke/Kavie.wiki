@@ -4,6 +4,7 @@ Kavie is a easy to use knockout js validation library
 
 this wiki contains some of the more advanced features to kavie
 
-* [Custom Rules](https://github.com/matthewnitschke/Kavie/wiki/Custom-Rules)
-* [Sections](https://github.com/matthewnitschke/Kavie/wiki/Sections)
-* [Async Validation](https://github.com/matthewnitschke/Kavie/wiki/Async-Validation)
+* [Custom Rules](https://github.com/matthewnitschke/Kavie/wiki/Custom-Rules) - Adding your own validation functions
+* [Sections](https://github.com/matthewnitschke/Kavie/wiki/Sections) - Bundling observable together
+* [Async Validation](https://github.com/matthewnitschke/Kavie/wiki/Async-Validation) - Validating with ajax and other async functions
+* [Miscellaneous Methods](https://github.com/matthewnitschke/Kavie/wiki/Miscellaneous-Methods) - Few miscellaneous methods that you can run on kavie
