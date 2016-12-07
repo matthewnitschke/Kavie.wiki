@@ -11,3 +11,6 @@ this wiki contains some of the more advanced features to kavie
 * [Sections](https://github.com/matthewnitschke/Kavie/wiki/Sections) - Bundling observable together
 
 * [Miscellaneous Methods](https://github.com/matthewnitschke/Kavie/wiki/Miscellaneous-Methods) - Few miscellaneous methods that you can run on kavie
+
+
+* [Changelog]() - A list with descriptions of each release 
