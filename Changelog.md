@@ -1,0 +1,25 @@
+### 1.1
+Added async validation
+
+### 1.0
+Finally felt comfortable with the software to pull it out of beta. Also wrote some tests for both validation methods and the library its self
+
+### 0.6
+Revamp of the validation messages system
+
+### 0.5
+Added validation messages, added unit test for validation rules, made majority of validation rules return true if empty, renamed min and max to minLength and maxLength 
+
+### 0.4
+More new advanced features. Added section children which give you the ability to chain sections together
+
+### 0.3
+New advanced features. Validation variables allow you to dynamiclly turn off validation on different kavie sections
+
+Removed old unused features: Kavie.add method removed, addToArray kavie property removed
+
+### 0.2
+Full rewrite of application, moved to a singelton pattern. Added sections which gave the ability to validate different areas of observalbes
+
+### 0.1
+First version. Basic implementation of ideas, bad execution
