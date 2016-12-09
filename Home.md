@@ -13,4 +13,4 @@ this wiki contains some of the more advanced features to kavie
 * [Miscellaneous Methods](https://github.com/matthewnitschke/Kavie/wiki/Miscellaneous-Methods) - Few miscellaneous methods that you can run on kavie
 
 
-* [Changelog]() - A list with descriptions of each release 
+* [Changelog](https://github.com/matthewnitschke/Kavie/wiki/Changelog) - A list with descriptions of each release 
