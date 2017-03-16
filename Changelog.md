@@ -1,3 +1,6 @@
+### 1.2
+Significant bug fixes all around, improved code, better async validation
+
 ### 1.1
 Added async validation
 
