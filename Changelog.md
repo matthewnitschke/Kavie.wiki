@@ -1,3 +1,6 @@
+### 2.0
+Redesign to isValid, now you can pass a string in and it will recognize it as a section. You also can pass an array of objects or sectionNames into isValid and it will validate all. Fixed major issues with async validation. And rewrote tests to better test async validation
+
 ### 1.2
 Significant bug fixes all around, improved code, better async validation
 
