@@ -24,7 +24,7 @@ self.otherValue = ko.observable().extend({
 
 // validates all observables in the basicInfo section
 // it will not validate the "otherValue" observable as it is not in the basicInfo section
-self.isSectionValid("basicInfo"); 
+self.isValid("basicInfo"); 
 ```
 
 ## Variable Validation
@@ -43,7 +43,7 @@ Kavie.addVariableValidation("dynamicSection", self.validate);
 self.submit = function(){
   // note the use of isSectionValid in this example
   // this method must be used if using variable validation
-  if (Kavie.isSectionValid("dynamicSection") { 
+  if (Kavie.isValid("dynamicSection") { 
     console.log("All Good!");
   }
 }
@@ -67,7 +67,7 @@ self.value2 = ko.observalbe().extend({
 Kavie.addSectionChild("parent", "child");
 
 self.submit = function(){
-  if (Kavie.isSectionValid("parent") { 
+  if (Kavie.isValid("parent") { 
     // both parent and child are valid
     console.log("All Good!");
   }
