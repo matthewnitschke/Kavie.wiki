@@ -1,5 +1,5 @@
 # Deactivate
-You can also deactivate kavie after isValid()
+You can deactivate kavie after isValid()
 
 ```javascript
 Kavie.deactivate(self); // will deactivate the entire viewModel
