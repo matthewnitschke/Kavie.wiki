@@ -1,3 +1,6 @@
+### 2.2
+Added section validators. You now can add validation rules to entire sections by using `Kavie.addSectionValidators()`
+
 ### 2.1
 Removed requirement to run isValid after isValidAsync to validate synchronous validators
 
