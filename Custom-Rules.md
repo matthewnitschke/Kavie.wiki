@@ -17,3 +17,5 @@ Kavie.validatorFunctions.isYea = {
 }
 ```
 All Kavie validatorFunctions are top down when it comes to priority. Meaning validator functions added before others will have their messages displayed first
+
+See [Async Validation]() for how to make custom async validation methods
