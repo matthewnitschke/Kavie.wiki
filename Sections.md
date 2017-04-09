@@ -26,6 +26,24 @@ self.otherValue = ko.observable().extend({
 // it will not validate the "otherValue" observable as it is not in the basicInfo section
 self.isValid("basicInfo"); 
 ```
+## Section Validators
+You can add validators to sections. These validators get applied to every observable in the section, including children sections
+
+```javascript
+self.value = ko.observalbe().extend({
+  kavie: {
+    section: "mySection",
+    minLength: 3
+  }
+});
+
+// makes every observable in mySection have a required validator on it
+Kavie.addSectionValidators("mySection", {
+  required: true
+});
+
+Kavie.isValid("mySection");
+```
 
 ## Variable Validation
 Sections have an ability to dynamiclly turn on and off their validation. This can be helpful when validating against optional areas of a form but when enabled still want the entire form to be filled out. In this example the kavie section will only be validated if the boolean observable validate is true
