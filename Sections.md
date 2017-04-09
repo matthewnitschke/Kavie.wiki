@@ -41,8 +41,6 @@ self.validate = ko.observable(true);
 Kavie.addVariableValidation("dynamicSection", self.validate);
 
 self.submit = function(){
-  // note the use of isSectionValid in this example
-  // this method must be used if using variable validation
   if (Kavie.isValid("dynamicSection") { 
     console.log("All Good!");
   }
