@@ -1,4 +1,4 @@
-#Deactivate
+# Deactivate
 You can also deactivate kavie after isValid()
 
 ```javascript
