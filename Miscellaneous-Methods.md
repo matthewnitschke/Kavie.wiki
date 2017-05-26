@@ -3,7 +3,7 @@ You can deactivate kavie after isValid()
 
 ```javascript
 Kavie.deactivate(self); // will deactivate the entire viewModel
-Kavie.deactivateSection("basicInfo"); // will deactivate just the basicInfo section
+Kavie.deactivate("basicInfo"); // will deactivate just the basicInfo section
 ```
 
 
