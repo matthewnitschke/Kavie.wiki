@@ -1,3 +1,6 @@
+### 2.3
+Added `Kavie.settings` which holds the `subscriptionValidation` boolean. This is defaulted to `true` and will control whether kavie will re-validate when the observable is notified 
+
 ### 2.2
 Added section validators: the ability to add validation rules that get applied to each observable in a section
 
