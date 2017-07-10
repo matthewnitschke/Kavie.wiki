@@ -24,7 +24,7 @@ self.otherValue = ko.observable().extend({
 
 // validates all observables in the basicInfo section
 // it will not validate the "otherValue" observable as it is not in the basicInfo section
-self.isValid("basicInfo"); 
+Kavie.isValid("basicInfo"); 
 ```
 ## Section Validators
 You can add validators to sections. These validators get applied to every observable in the section, including children sections
