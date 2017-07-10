@@ -1,3 +1,6 @@
+### 2.4
+Added ability to pass a singular observable into `Kavie.isValid()`
+
 ### 2.3
 Added `Kavie.settings` which holds the `subscriptionValidation` boolean. This is defaulted to `true` and will control whether kavie will re-validate when the observable is notified 
 
