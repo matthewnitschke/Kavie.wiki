@@ -1,3 +1,6 @@
+### 2.5
+Added node and amd module support, also added CI to project
+
 ### 2.4
 Added ability to pass a singular observable into `Kavie.isValid()`
 
